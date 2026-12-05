@@ -23,28 +23,6 @@ We propose SKT to address this issue by adaptive integration of modality gradien
 * opencv 4.9.0.80
 * numpy 1.24.1
 
-## Dataset
-
-Download Dataset: 
-
-The DVM cars dataset is open-access and can be found [here](https://deepvisualmarketing.github.io/).
-
-The CelebA dataset is open-access and can be found [here](https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html).
-
-The SUN dataset is open-access and can be found [here](https://groups.csail.mit.edu/vision/SUN/hierarchy.html).
-
-The Adoption dataset is open-access and can be found [here](https://www.kaggle.com/competitions/petfinder-adoption-prediction).
-
-The Pawpularity dataset is open-access and can be found [here](https://www.kaggle.com/competitions/petfinder-pawpularity-score).
-
-The Avito dataset is open-access and can be found [here](https://www.kaggle.com/competitions/avito-demand-prediction).
-
-## Training
-
-For training, we provide hyper-parameter settings in `/configs/configs.yaml`.
-
-Your data should be constructed in `/configs/dataset`.
-
 ### Running
 
 ```bash
